@@ -31,8 +31,16 @@ graph TD
     Elysium --> Scripts["Scripts/"]
     Elysium --> Search["Search/"]
 
+    Search --> folder1["AppBarn/"]
+    Search --> folder2["Webology/"]
 
-   Search --> folder1["Apps/"]
+    folder1 --> file1["Emulators/"]
+    file1 --> file1a["DeSmuME.zip"]
+    file1 --> file1b["mGBA.zip"]
+    file1 --> file1c["Snes9x.zip"]
+
+    folder2 --> file2["Bibi/"]
+    file2 --> file2a["index.html"]
 
 `
 
