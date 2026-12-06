@@ -24,7 +24,7 @@ Elysium is a plug-and-play web app platform that allows users to integrate, orga
 
 ```mermaid
 graph TD
-    Search["Apps/"] --> Apps["Search/"]
+    Elysium ["Search/"] --> Search["Elysium/"]
 
     Apps --> folder1["AppBarn/"]
     Apps --> folder2["Webology/"]
