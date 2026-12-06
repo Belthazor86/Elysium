@@ -55,11 +55,13 @@ graph TD
 
 **Project Guidelines**
 
-> 🚀 **Continuous improvement :** An ongoing effort to enhance Elysium.
+> 🚀 **Continuous improvement:** An ongoing effort to enhance Elysium.
 > 
 > 📝 **Usage:** Elysium is for personal use only.
 >
 > 🆘 **Help:** If you have any issues with Elysium please reach out politely in GitHub Discussions
+>
+> 🛡️ **Security:** Elysium is scanned with VirusTotal.
 
 ---
 
