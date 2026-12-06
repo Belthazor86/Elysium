@@ -8,8 +8,10 @@ Elysium is a plug-and-play web app platform that allows users to integrate, orga
 **Instructions**
 
 1. Place Elysium inside **[Basilisk:](https://github.com/Belthazor86/Basilisk)** 
-2. Add favorite content to each of the categories 
-3. Xtras shows the folder structure for each category 
+2. Add favorite content to each of the categories
+3. Add wallpapers in the Dashboard/Wallpapers folder
+4. Change main logo in Logos/Main (Optional) 
+5. Xtras contains the guides for each of the categories 
 
 ---
 
