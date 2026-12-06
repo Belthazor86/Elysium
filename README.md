@@ -1,7 +1,7 @@
 
 # **Elysium: Web Platform**   [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/Belthazor86)
 
-Origin: Elysium (also called the Elysian Fields) is the blessed afterlife paradise in Greek mythology reserved for heroic, righteous, or god-favored souls. **[more](https://en.wikipedia.org/wiki/Elysium)**
+Origin: Elysium (also called the Elysian Fields) is the blessed afterlife paradise in Greek mythology reserved for heroic, righteous, or god-favored souls **[more](https://en.wikipedia.org/wiki/Elysium)**
 
 Description: Elysium is a plug-and-play web app platform that allows users to integrate, organize, and interact with your favorite web apps and content from a single unified dashboard.
 
