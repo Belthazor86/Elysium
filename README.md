@@ -22,30 +22,21 @@ Elysium is a plug-and-play web app platform that allows users to integrate, orga
 
 ---
 
-
 ```mermaid
 graph TD
-    Search["Elysium/"] --> Elysium["Search/"]
+    Files["Apps/"] --> Apps["Files/"]
 
+    Apps --> folder1["AppBarn/"]
+    Apps --> folder2["Webology/"]
 
-    Elysium --> file1["html/"]
-    Elysium --> file2["swf/"]
-    Elysium --> file3["xtras/"]
+    folder1 --> file1["Emulators/"]
+    file1 --> file1a["DeSmuME.zip"]
+    file1a --> file1b["mGBA.zip"]
+    file1b --> file1c["Snes9x.zip"]
 
-
-    file1 --> file4["game1.swf"]
-    file1 --> file5["game2.swf"]
-    file1 --> file6["game3.swf"]
-
-
-    file2 --> file7["game1.html"]
-    file2 --> file8["game2.html"]
-    file2 --> file9["game3.html"]
-
-
-    file3 --> file10["Adobe Flash Players/"]
-    file3 --> file11["Macromedia Projector/"]
-
+    
+    folder2 --> file2["Bibi/"]
+    file2 --> file2a["index.html"]
 
 ```
 
