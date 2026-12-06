@@ -35,16 +35,16 @@ graph TD
 
     Search --> folder1["Apps/"]
     Search --> folder2["Audio/"]
-    Search --> folder2["Books/"]
-    Search --> folder2["Comics/"]
-    Search --> folder2["Gallary/"]
-    Search --> folder2["Gaming"]
-    Search --> folder2["Media/"]
-    Search --> folder2["Music/"]
-    Search --> folder2["Novels/"]
-    Search --> folder2["Office/"]
-    Search --> folder2["Videos/"]
-    Search --> folder2["Xtras/"]
+    Search --> folder3["Books/"]
+    Search --> folder4["Comics/"]
+    Search --> folder5["Gallary/"]
+    Search --> folder6["Gaming"]
+    Search --> folder7["Media/"]
+    Search --> folder8["Music/"]
+    Search --> folder9["Novels/"]
+    Search --> folder10["Office/"]
+    Search --> folder11["Videos/"]
+    Search --> folder12["Xtras/"]
 
 
 
