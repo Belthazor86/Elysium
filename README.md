@@ -9,7 +9,7 @@ Description: Elysium is a plug-and-play web app platform that allows users to in
 
 **Instructions**
 
-1. Place Elysium inside **[Basilisk:](https://github.com/Belthazor86/Basilisk)** 
+1. Place Elysium inside **[Basilisk](https://github.com/Belthazor86/Basilisk)** 
 2. Add favorite content to each of the categories
 3. Change wallpapers in the Dashboard/Wallpapers folder (Optional) 
 4. Change main logo in Logos/Main (Optional) 
