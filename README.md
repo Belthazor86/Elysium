@@ -32,7 +32,7 @@ graph TD
     Elysium --> Search["Search/"]
 
 
-   Search --> Search["Apps/"]
+   Search --> folder1["Apps/"]
 
 `
 
