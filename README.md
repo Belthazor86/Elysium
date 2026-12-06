@@ -22,7 +22,7 @@ Elysium is a plug-and-play web app platform that allows users to integrate, orga
 
 ---
 
-
+**Folder Structure**
 
 ```mermaid
 graph TD
