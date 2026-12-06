@@ -22,6 +22,8 @@ Elysium is a plug-and-play web app platform that allows users to integrate, orga
 
 ---
 
+
+
 ```mermaid
 graph TD
     Elysium["Elysium/"] --> CSS["CSS/"]
@@ -33,10 +35,9 @@ graph TD
 
     Search --> folder1["Apps/"]
     Search --> folder2["Audio/"]
+```
 
 ---
-
-`
 
 
 
