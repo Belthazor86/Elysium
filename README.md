@@ -46,23 +46,9 @@ graph TD
     Search --> folder11["Videos/"]
     Search --> folder12["Xtras/"]
 
-
-
-
-
-
-
-
 ```
 
 ---
-
-
-
-
-
----
-    
 
 **Project Guidelines**
 
