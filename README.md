@@ -24,13 +24,17 @@ Elysium is a plug-and-play web app platform that allows users to integrate, orga
 
 ```mermaid
 graph TD
-    Elysium["Elysium/"] --> css["css/"]
-    Elysium --> fonts["fonts/"]
-    Elysium --> scripts["scripts/"]
-    Elysium --> dashboard["dashboard/"]
-    Elysium --> Search["search/"]
+    Elysium["Elysium/"] --> CSS["CSS/"]
+    Elysium --> Dashboard["Dashboard/"]
+    Elysium --> Fonts["Fonts/"]
+    Elysium --> Logos["Logos/"]
+    Elysium --> Scripts["Scripts/"]
+    Elysium --> Search["Search/"]
 
-```
+
+   Search --> Search["Apps/"]
+
+`
 
 
 
