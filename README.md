@@ -25,12 +25,12 @@ Elysium is a plug-and-play web app platform that allows users to integrate, orga
 
 ```mermaid
 graph TD
-    Elysium["Elysium/"] --> folder1["Games/"]
+    Search["Elysium/"] --> Elysium["Search/"]
 
 
-    folder1 --> file1["html/"]
-    folder1 --> file2["swf/"]
-    folder1 --> file3["xtras/"]
+    Elysium --> file1["html/"]
+    Elysium --> file2["swf/"]
+    Elysium --> file3["xtras/"]
 
 
     file1 --> file4["game1.swf"]
