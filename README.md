@@ -7,11 +7,10 @@ Elysium is a plug-and-play web app platform that allows users to integrate, orga
 
 **Instructions**
 
-1. Add flash and HTML 5 games to their respective folders.
-2. Scan flash or HTML 5 to display the games.
-3. Load flash or HTML 5 games from cloud storage or internal/external storage.
-4. Play games with different versions of Adobe Flash Player and Macromedia Projectors 
- 
+1. Place Elysium inside **[Basilisk:](https://github.com/Belthazor86/Basilisk)** 
+2. Add favorite content to each of the categories 
+3. Xtras shows the folder structure for each category 
+
 ---
 
 **Key Features**
