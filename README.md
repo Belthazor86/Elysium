@@ -26,8 +26,8 @@ Elysium is a plug-and-play web app platform that allows users to integrate, orga
 graph TD
     Elysium ["Search/"] --> Search["Elysium/"]
 
-    Apps --> folder1["AppBarn/"]
-    Apps --> folder2["Webology/"]
+    Search --> folder1["AppBarn/"]
+    Search --> folder2["Webology/"]
 
     folder1 --> file1["Emulators/"]
     file1 --> file1a["DeSmuME.zip"]
