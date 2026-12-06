@@ -1,1 +1,68 @@
-# Elysium
+
+# **Elysium: Web Platform**   [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/Belthazor86)
+
+Elysium is a plug-and-play web app platform that allows users to integrate, organize, and interact with your favorite web apps and content from a single unified dashboard.
+
+---
+
+**Instructions**
+
+1. Add flash and HTML 5 games to their respective folders.
+2. Scan flash or HTML 5 to display the games.
+3. Load flash or HTML 5 games from cloud storage or internal/external storage.
+4. Play games with different versions of Adobe Flash Player and Macromedia Projectors 
+ 
+---
+
+**Key Features**
+
+* **Centralized Hub:** Access books, comics, music, podcasts, games, and PDFs in one place.
+* **Flexible Storage:** Load content directly from local storage, external drives, or cloud services like Google Drive and Box.
+* **Fully Customizable:** Easily add your own web apps and create tailored categories.
+
+---
+
+
+```mermaid
+graph TD
+    Elysium["Elysium/"] --> folder1["Games/"]
+
+
+    folder1 --> file1["html/"]
+    folder1 --> file2["swf/"]
+    folder1 --> file3["xtras/"]
+
+
+    file1 --> file4["game1.swf"]
+    file1 --> file5["game2.swf"]
+    file1 --> file6["game3.swf"]
+
+
+    file2 --> file7["game1.html"]
+    file2 --> file8["game2.html"]
+    file2 --> file9["game3.html"]
+
+
+    file3 --> file10["Adobe Flash Players/"]
+    file3 --> file11["Macromedia Projector/"]
+
+
+```
+
+
+**Project Guidelines**
+
+> 🚀 **Continuous improvement :** An ongoing effort to enhance Elysium.
+> 
+> 📝 **Usage:** Elysium is for personal use only.
+>
+> 🆘 **Help:** If you have any issues with Elysium please reach out politely in GitHub Discussions
+
+---
+
+
+<p align="center">
+  <a href="">⬇️ Download</a>
+   <a href="https://github.com/sponsors/Belthazor86">💖 Support</a>
+  <a href="https://github.com/Belthazor86/Valinor">🏠 Home</a>
+</p>
